@@ -1,8 +1,6 @@
-So you're ready to go play minecraft with your MIDI drum kit! But wait, oh no, you don't know which note values commonly relate to what on your drums and you most certainly cannot be bothered to remap them or, worse yet, google it?!
+Here's a list of MIDI values for common percussion notes.
 
-Well, here is a handy list for you!
-
-**Percussion Thingo**|** Pitch Number**
+**Percussion Name**|** Pitch Number**
 :-----:|:-----:
 BassDrum2|35
 BassDrum1|36
