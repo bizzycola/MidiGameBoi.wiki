@@ -1,3 +1,3 @@
-Welcome to the MidiGameBoi wiki!
+Not much here, configuration details are in the README.
 
-Most information you need to know is actually included in the readme! Some additional pages may be added here for clarification, useful notes, etc.
+There are 2 pages here containing common MIDI values you can set, one for keyboard notes and one for common percussion notes.
