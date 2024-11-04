@@ -1,4 +1,4 @@
-Hey! So you went to configure the binds and realized you don't know which MIDI pitch number correlates to which note? Well I can help! Here is a list of notes from C-1 to G9 and the associated number you can use in your bind file!
+Here's a list of all keyboard notes from C1 to G9.
 
 ** Note Name **|** Pitch Number **
 :-----:|:-----:
